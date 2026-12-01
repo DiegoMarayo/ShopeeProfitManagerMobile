@@ -26,15 +26,23 @@ export const styles = StyleSheet.create({
     },
 
     periodoContainer: {
-        marginBottom: 20,
-    },
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    marginBottom: 20,
+},
 
     periodoLabel: {
         fontSize: 12,
         fontWeight: '600',
         color: '#64748B',
         letterSpacing: 1,
-        marginBottom: 5,
+    },
+
+    periodoPicker: {
+    width: 130,
+    height: 45,
+    justifyContent: 'center',
     },
 
     subtitulo: {
@@ -128,4 +136,5 @@ export const styles = StyleSheet.create({
         textAlign: 'center',
         marginTop: 30,
     },
+
 });
